@@ -21,6 +21,7 @@ Here are a few things I’m working on or have built:
 - **[Suckless](https://github.com/indyleo/suckless)** – Suckless tools i use.
 - **[Tool Scripts](https://github.com/indyleo/scripts)** – Handy shell scripts to make life easier.
 - **[Wallpapers](https://github.com/indyleo/Wallpapers)** – My curated wallpaper collection for multiple themes.
+- **[Conways GOL](https://github.com/indyleo/life-wallpaper)** – My animated wallpaper.
 - **[Portfilio](https://www.linuxlab.work/)** - Portfilio Website.
 ## Connect With Me
 
