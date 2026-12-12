@@ -18,7 +18,6 @@ Here are a few things I’m working on or have built:
 
 - **[Catalyst](https://github.com/indyleo/Catalyst)** – Install system configurations.
 - **[My Dotfiles](https://github.com/indyleo/dotfiles-stow)** – Opimized workflow for me.
-- **[Suckless](https://github.com/indyleo/suckless)** – Suckless tools i use.
 - **[Tool Scripts](https://github.com/indyleo/scripts)** – Handy shell scripts to make life easier.
 - **[Wallpapers](https://github.com/indyleo/Wallpapers)** – My curated wallpaper collection for multiple themes.
 - **[Conways GOL](https://github.com/indyleo/life-wallpaper)** – My animated wallpaper.
